@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Dashboard Brief | VizSight Analytics</title>
+<meta name="description" content="A two-page brief the business fills in before a dashboard build starts. Download the fillable PDF or the Word version, free.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#1A2633;--ink2:#3A4754;--muted:#5B6773;--line:#D4DADE;--soft:#E3E8EB;--paper:#F3F5F4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ink)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+h1,h2,h3{margin:0;line-height:1.1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:10px;height:64px}
+.brand{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);text-decoration:none;display:flex;align-items:center;gap:10px}
+</style>
+<header class="top"><div class="wrap">
+<a class="brand" href="https://vizsight.com"><svg role="img" aria-label="VizSight logo" width="24" height="24" viewBox="46.5 32 442 442"><circle cx="267.5" cy="253" r="211" fill="none" stroke="#1A2633" stroke-width="19.5"></circle><path fill="#1A2633" d="M121 180L209 333L289.5 188C291 180 281.5 175.5 278 183L239 258L195 180Z"></path><path fill="#1A2633" d="M325 181L247 321C243.5 328 251 332.5 254 327L295 249L340 328L410 328Z"></path></svg>VizSight Analytics</a>
+</div></header>
+
+<style>
+.hero{padding:56px 0 48px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center}
+.hero h1{font-size:52px;font-weight:700;letter-spacing:-.02em;line-height:1.05}
+.lede{font-size:19px;color:var(--ink2);margin:18px 0 28px;max-width:34em}
+.dl{display:grid;gap:12px}
+.btn{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 16px;padding:14px 18px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:#fff}
+.btn:hover,.btn:focus-visible{border-color:var(--ink)}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.btn b{font-size:17px;font-weight:600}
+.btn span{grid-column:1;font-size:14px;color:var(--muted)}
+.btn i{grid-row:1/3;grid-column:2;font-style:normal}
+.btn.main{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.main span{color:#C9D2DA}
+.stack{position:relative;aspect-ratio:1024/1180}
+.stack img{position:absolute;width:78%;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(26,38,51,.45);background:#fff}
+.stack img:first-child{left:0;top:0}
+.stack img:last-child{right:0;top:9%}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:36px}.hero h1{font-size:40px}}
+</style>
+<section class="hero"><div class="wrap">
+<div>
+<h1>The Dashboard Brief</h1>
+<p class="lede">A two-page brief the business fills in before a dashboard build starts. It gets the decision, the questions and the data agreed before anyone opens a tool.</p>
+<div class="dl">
+<a class="btn main" href="files/The-Dashboard-Brief-fillable.pdf" download><b>Fillable PDF</b><span>Type straight into it in any PDF reader.</span><i>↓</i></a>
+<a class="btn" href="files/The-Dashboard-Brief.docx" download><b>Word version</b><span>Edit it or add it to your own templates.</span><i>↓</i></a>
+<a class="btn" href="files/The-Dashboard-Brief-worked-example.pdf" download><b>Worked example</b><span>A filled-in brief for a weekly retail trading review.</span><i>↓</i></a>
+</div>
+</div>
+<div class="stack" aria-hidden="true">
+<img src="img/blank-part-1.jpg" alt="">
+<img src="img/example-part-1.jpg" alt="">
+</div>
+</div></section>
+
+<style>
+.how{padding:56px 0;border-bottom:1px solid var(--line)}
+.how h2,.pages h2,.fb h2{font-size:32px;font-weight:700;letter-spacing:-.01em}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:28px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{border-top:2px solid var(--ink);padding-top:14px;counter-increment:s}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:13px;color:var(--muted);display:block;margin-bottom:6px}
+.steps h3{font-size:19px;font-weight:600;margin-bottom:6px}
+.steps p{margin:0;color:var(--ink2);font-size:16px}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="how"><div class="wrap">
+<h2>How to Use It</h2>
+<ol class="steps">
+<li><h3>The requester fills in part 1</h3><p>Who it's for, the decision it supports, the questions it must answer and what is out of scope.</p></li>
+<li><h3>The builder fills in part 2</h3><p>Metrics and their definitions, the context people need, the data sources and any build constraints.</p></li>
+<li><h3>Both agree on Definition of Done</h3><p>Sign it off before work starts, so everyone knows what "finished" looks like.</p></li>
+</ol>
+</div></section>
+
+<style>
+.pages{padding:56px 0;background:var(--paper);border-bottom:1px solid var(--line)}
+.pages .sub{color:var(--muted);margin:8px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.grid figure{margin:0}
+.grid a{display:block;border:1px solid var(--line);background:#fff}
+.grid a:hover,.grid a:focus-visible{border-color:var(--ink)}
+.grid img{display:block;width:100%;height:auto}
+.grid figcaption{font-size:14px;color:var(--ink2);margin-top:8px}
+@media(max-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="pages"><div class="wrap">
+<h2>Every Page</h2>
+<p class="sub">The blank brief and the worked example. Select a page to see it full size.</p>
+<div class="grid">
+<figure><a href="img/blank-part-1.jpg"><img src="img/blank-part-1.jpg" alt="Blank brief, part 1: dashboard purpose" loading="lazy" width="1200" height="1553"></a><figcaption>Part 1: Dashboard purpose</figcaption></figure>
+<figure><a href="img/blank-part-2.jpg"><img src="img/blank-part-2.jpg" alt="Blank brief, part 2: build specification" loading="lazy" width="1200" height="1553"></a><figcaption>Part 2: Build specification</figcaption></figure>
+<figure><a href="img/example-part-1.jpg"><img src="img/example-part-1.jpg" alt="Worked example, part 1" loading="lazy" width="1200" height="1553"></a><figcaption>Worked example, part 1</figcaption></figure>
+<figure><a href="img/example-part-2.jpg"><img src="img/example-part-2.jpg" alt="Worked example, part 2" loading="lazy" width="1200" height="1553"></a><figcaption>Worked example, part 2</figcaption></figure>
+</div>
+</div></section>
+
+<style>
+.fb{padding:56px 0;background:var(--ink);color:#fff}
+.fb .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.fb p{margin:10px 0 0;color:#C9D2DA;max-width:36em}
+.fb a{display:inline-block;padding:14px 22px;background:#fff;color:var(--ink);font-weight:600;text-decoration:none;border:1px solid #fff}
+.fb a:hover,.fb a:focus-visible{background:transparent;color:#fff}
+@media(max-width:820px){.fb .wrap{grid-template-columns:1fr}}
+</style>
+<section class="fb"><div class="wrap">
+<div><h2>Tried It? Tell Us What Worked</h2>
+<p>Use it on a real request, then tell us what helped, what got in the way and what you would remove. It takes 3 to 5 minutes and your name is optional.</p></div>
+<a href="https://tally.so/r/DqepPN?resource=dashboard-brief">Give feedback</a>
+</div></section>
+
+<style>
+footer{padding:28px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<footer><div class="wrap">
+<span>Dashboards, analytical tools, and data experiences designed to drive action.</span>
+<a href="https://vizsight.com">vizsight.com</a>
+</div></footer>
+
+</body>
+</html>
